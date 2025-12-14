@@ -1,0 +1,10 @@
+{
+    "editor.defaultFormatter": "GitHub.copilot-chat",
+    "github.copilot.chat.copilotDebugCommand.enabled": true,
+    "github.copilot.chat.anthropic.tools.websearch.enabled": true,
+    "intelephense.codeLens.usages.enable": true,
+    "intelephense.codeLens.references.enable": true,
+    "intelephense.codeLens.parent.enable": true,
+    "gitlens.views.branches.showRemoteBranches": true,
+    "github.copilot.chat.agent.autoFix": true
+}
