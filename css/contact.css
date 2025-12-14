@@ -1,0 +1,6 @@
+.site-contact { margin:18px 0; font-size:14px; color:#333; line-height:1.45; }
+.site-contact h3 { margin:0 0 8px; font-size:16px; }
+.site-contact p { margin:6px 0; }
+.site-contact a { color:#0a58ca; text-decoration:underline; }
+.whatsapp-cta { display:inline-block; background:#25D366; color:#fff; padding:6px 10px; border-radius:6px; text-decoration:none; font-weight:600; }
+.whatsapp-cta .whatsapp-icon { margin-right:6px; }
